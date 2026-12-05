@@ -6,10 +6,8 @@
   "author": "Hiba",
   "scripts": {
     "client": "cd client && npm run dev",
-    "server": "cd server && npm run dev",
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
     "build": "cd client && npm run build",
-    "install-all": "cd client && npm install && cd ../server && npm install"
+    "install-all": "cd client && npm install"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
