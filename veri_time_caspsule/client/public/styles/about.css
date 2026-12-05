@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com");
+@import url("https://fonts.gstatic.com");
+@import url("https://fonts.googleapis.com/css2?family=VT323&display=swap");
+
+.about-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  position: relative;
+}
+.about-content {
+  max-width: 800px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 3px solid #a400a0;
+  border-radius: 20px;
+  padding: 40px;
+  margin: 20px 0;
+  box-shadow: 0 10px 30px rgba(164, 0, 160, 0.2);
+  animation: float 6s ease-in-out infinite;
+  position: relative;
+  z-index: 100;
+}
+
+.about-content h1 {
+  font-family: "VT323", monospace;
+  font-size: 48px;
+  color: #a400a0;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-section {
+  margin: 30px 0;
+  padding: 20px;
+  background-color: rgba(164, 0, 160, 0.05);
+  border-radius: 12px;
+  border-left: 4px solid #a400a0;
+}
+
+.about-section h2 {
+  font-family: "VT323", monospace;
+  font-size: 32px;
+  color: #a400a0;
+  margin-bottom: 15px;
+}
+
+.about-section p {
+  font-family: "VT323", monospace;
+  font-size: 22px;
+  color: #a400a0;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.about-section p strong {
+  font-weight: bold;
+  color: #6c016a;
+}
+
+.submit-button,
+.back-button {
+  width: 200px;
+  height: 60px;
+  background-image: url("../images/left_button.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom;
+  border: none;
+  color: #a400a0;
+  font-size: 30px;
+  cursor: pointer;
+  font-family: "VT323", monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.submit-button-letter {
+  width: 250px;
+  height: 70px;
+  background-image: url("../images/left_button.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom;
+  border: none;
+  color: #a400a0;
+  font-size: 20px;
+  cursor: pointer;
+  font-family: "VT323", monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-content {
+    padding: 30px 20px;
+  }
+
+  .about-content h1 {
+    font-size: 36px;
+  }
+
+  .about-section h2 {
+    font-size: 26px;
+  }
+
+  .about-section p {
+    font-size: 20px;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .button-container button {
+    width: 100%;
+    max-width: 250px;
+  }
+}
