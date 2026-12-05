@@ -1,0 +1,19 @@
+services:
+  server:
+    build: ./veri_time_capsule/server
+    environment:
+      UNLOCK_DATE: "2027-01-01T00:00:00Z"
+    volumes:
+      - capsule-data:/data
+    restart: unless-stopped
+
+  client:
+    build: ./veri_time_capsule/client
+    ports:
+      - "3000:8080"
+    depends_on:
+      - server
+    restart: unless-stopped
+
+volumes:
+  capsule-data:

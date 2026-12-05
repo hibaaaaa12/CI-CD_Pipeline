@@ -7,7 +7,10 @@ const UNLOCK_DATE = new Date(process.env.UNLOCK_DATE || "2027-01-01T00:00:00Z");
 const isUnlocked = () => Date.now() >= UNLOCK_DATE.getTime();
 
 
-const FILE = "./data.json";
+const FILE = process.env.DATA_FILE || "./data.json";
+const PORT = process.env.PORT || 5000;
+
+
 const load = () =>
   fs.existsSync(FILE)
     ? JSON.parse(fs.readFileSync(FILE))
@@ -95,4 +98,4 @@ app.get("/api/letters/event-status", (req, res) => {
   });
 });
 
-app.listen(5000, () => console.log("Server running on http://localhost:5000"));
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
