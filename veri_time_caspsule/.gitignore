@@ -12,3 +12,5 @@ npm-debug.log*
 # Runtime data
 .DS_Store
 .thumbs.db
+
+data.json

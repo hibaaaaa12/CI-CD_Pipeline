@@ -9,14 +9,15 @@ function LetterToSelf() {
 
   const { userId, username } = location.state || {};
 
-  if (!userId) {
-    navigate("/start");
-    return null;
-  }
 
   const [message, setMessage] = useState("");
   const [charCount, setCharCount] = useState(0);
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  if (!userId) {
+    return <Navigate to="/start" replace />;
+  }
+
 
   const handleTextareaChange = (e) => {
     const value = e.target.value;

@@ -13,7 +13,7 @@ function LetterToVerivery() {
   // Redirect if no user data
   useEffect(() => {
     if (!userId) {
-      console.log("❌ No userId found, redirecting to start");
+      console.log("No userId found, redirecting to start");
       navigate("/start");
     }
   }, [userId, navigate]);
