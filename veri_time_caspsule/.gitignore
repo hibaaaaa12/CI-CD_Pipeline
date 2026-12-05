@@ -1,16 +1,22 @@
 # Environment variables
 .env
-.env.local
+.env.*
+!.env.example
 
-# Node modules
+# Dependencies
 node_modules/
+
+# Build output
+dist/
 
 # Logs
 *.log
 npm-debug.log*
 
-# Runtime data
+# OS files
 .DS_Store
-.thumbs.db
+Thumbs.db
+desktop.ini
 
-data.json
+# Local data (contains emails and letters)
+server/data.json
