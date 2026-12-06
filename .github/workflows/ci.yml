@@ -5,16 +5,25 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  permissions:
+    contents: read
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     env:
-      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/2521
+      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/twenty-five-twenty-one
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Run Gitleaks scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check HTML files
         run: npx --yes htmlhint "app/**/*.html"
