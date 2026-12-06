@@ -1,7 +1,7 @@
 services:
   web:
     build: ./app
-    image: hibaaaaa/YOUR-IMAGE-NAME:1.0.0
+    image: hibaaaaa/2521:latest
     ports:
       - "3000:8080"
     restart: unless-stopped
