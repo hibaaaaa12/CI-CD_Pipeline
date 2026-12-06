@@ -10,7 +10,7 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     env:
-      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/YOUR-IMAGE-NAME
+      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/2521
 
     steps:
       - name: Checkout repository
