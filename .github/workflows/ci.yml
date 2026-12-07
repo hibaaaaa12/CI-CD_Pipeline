@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  #testtttttt
 
 jobs:
   build-and-deploy:
